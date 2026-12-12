@@ -192,6 +192,24 @@ Understanding the Relationships
 
 The application currently stores records in ArrayList collections in memory. Data is not permanently stored and will be lost when the application terminates.
 
-9.Project Objective
+9. Project Objective
 
-The objective of LearnTrack is to apply Core Java and object-oriented programming concepts by building a modular, menu-driven management application.
+The objective of LearnTrack is to apply Core Java and object-oriented programming concepts by building a modular, menu-driven management appliaction.
+
+
+10. Application Workflow
+
+The application follows a layered architecture:
+
+1. **UI Layer:** Main.java displays menus and accepts user input.
+2. **Service Layer:** Handles application logic for students, courses, and enrollments.
+3. **Repository Layer:** Stores and retrieves records using ArrayList.
+4. **Entity Layer:** Contains the Student, Course, Person, and Enrollment classes.
+
+Enrollment Workflow
+
+- The administrator selects a student and a course.
+- The application checks whether the student exists and is active.
+- It checks whether the course exists and is active.
+- It prevents duplicate active enrollments.
+- If all validations pass, the enrollment is saved with an ACTIVE status.
