@@ -1,0 +1,19 @@
+1. What are JDK, JRE, and JVM?
+JVM (Java Virtual Machine): The JVM runs Java bytecode. It is responsible for executing the program.
+JRE (Java Runtime Environment): The JRE provides what is needed to run a Java program. It includes the JVM and the libraries the program needs.
+JDK (Java Development Kit): The JDK provides the tools developers need to write, compile, and run Java programs. It includes the compiler and the runtime components.
+
+
+2. You write Java source code in a file ending in .java. The Java compiler converts that source code into bytecode, which is stored in a .class file.
+
+Bytecode is an intermediate form of instructions. It is not the original Java source code,
+and it is not machine code written for one specific type of computer processor.
+The JVM reads and executes this bytecode.
+
+
+3. What does “Write Once, Run Anywhere” mean?
+
+“Write once, run anywhere” means that you can write a Java program and compile it into bytecode.
+The same bytecode can usually run on different operating systems, such as Windows, macOS, and Linux, without rewriting the program for each one.
+This is possible because each platform can have its own JVM, which knows how to run the bytecode on that platform.
+A program may still rely on operating-system-specific features, so this is a portability goal rather than a promise that every Java program will run everywhere without changes.
